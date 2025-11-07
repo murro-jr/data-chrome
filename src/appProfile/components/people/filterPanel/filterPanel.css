@@ -1,0 +1,28 @@
+.filter-panel-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  padding: 10px;
+}
+
+.filter-clear-all {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: left;
+  color: #808083;
+  border: none;
+
+  &:hover {
+    background-color: transparent;
+    color: #808083;
+  }
+}
+
+.filter-panel-list {
+  max-height: 250px;
+  overflow-y: scroll;
+  font-family: 'Inter', sans-serif;
+}

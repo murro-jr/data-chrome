@@ -1,0 +1,85 @@
+.popup-active {
+  background: rgba(0, 0, 0, 0.01) !important;
+  z-index: 1 !important;
+}
+
+.financials-container {
+  border-radius: 10px;
+  border: 1px solid #e7e7e7;
+  padding: 5px;
+  margin: 20px auto;
+  width: 90%;
+  background: #fefefe;
+  font-family: 'Inter', sans-serif;
+
+  .financials-title {
+    padding-left: 20px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+    color: #5d5e62;
+  }
+
+  .financials-details-list {
+    padding-left: 20px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .legal-entities-list-separator {
+    margin: 10px auto 0 auto;
+    width: 90%;
+    height: 1px;
+    background-color: #000;
+  }
+
+  .legal-entities-list-view-all {
+    margin: 10px auto;
+    padding-bottom: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    color: #26345e;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    width: 80%;
+
+    .view-all-lock {
+      margin-left: 5px;
+    }
+  }
+
+  .legal-entities-block {
+    font-size: 16px;
+    margin-top: 10px;
+
+    .legal-entities-block-title {
+      color: grey;
+      font-size: 16px;
+      font-weight: bold;
+      text-align: left;
+    }
+
+    .legal-entity-item {
+      margin: 15px;
+      text-align: left;
+      font-weight: bold;
+
+      .legal-entity-name {
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        text-align: left;
+      }
+
+      .registration-country {
+        margin-top: 5px;
+        color: lightgrey;
+      }
+    }
+  }
+}

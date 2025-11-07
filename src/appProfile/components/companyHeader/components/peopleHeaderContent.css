@@ -1,0 +1,9 @@
+.people-header-content {
+  text-align: center;
+  margin: 10px auto;
+  font-family: 'Inter', sans-serif;
+  width: 90%;
+  .red {
+    color: red;
+  }
+}

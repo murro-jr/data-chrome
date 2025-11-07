@@ -1,0 +1,112 @@
+.manage-exclusions-container {
+  font-family: 'Inter', sans-serif;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+
+  .manage-exclusion-list {
+    overflow: auto;
+    max-height: 100px;
+  }
+
+  .manage-exclusions-header {
+    margin: 20px;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  .manage-exclusion-search {
+    position: relative;
+    display: inline-block;
+    margin: 0 auto;
+
+    .enter-domain {
+      width: 280px;
+      height: 40px;
+      border-radius: 50px;
+      border: 1px solid #808083;
+      padding-left: 20px;
+      box-sizing: border-box;
+    }
+
+    .enter-domain::placeholder {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 24px;
+      color: #808083;
+    }
+
+    .search-icon {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+
+  .manage-exclusion-example {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 13px;
+    text-align: left;
+    color: #808083;
+    margin: 0 auto;
+    padding-bottom: 10px;
+  }
+
+  .domain-item {
+    background: #fafafa;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 5px auto;
+    width: 280px;
+    height: 34px;
+    align-items: center;
+  }
+
+  .domain-item-label {
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    color: #18191f;
+    margin-left: 10px;
+  }
+
+  .remove-domain {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+
+  .manage-exclusions-buttons {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+  }
+
+  .clear-all {
+    margin-left: 20px;
+    border-radius: 53px;
+    border: none;
+    background: none;
+    color: #808083;
+  }
+
+  .save-exclusion {
+    margin-right: 20px;
+    border-radius: 53px;
+    color: white;
+    background: #26345e;
+  }
+
+  .clear-all,
+  .save-exclusion {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 24px;
+  }
+}

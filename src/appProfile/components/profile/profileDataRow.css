@@ -1,0 +1,20 @@
+.profile-data-row {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 10px 0px;
+  min-height: 40px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  z-index: 1;
+
+  .profile-data-row-title {
+    color: grey;
+    margin-bottom: 5px;
+  }
+
+  .profile-data-row-text {
+    margin-top: 5px;
+  }
+}

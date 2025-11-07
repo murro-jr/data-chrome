@@ -1,0 +1,12 @@
+.email-validity-header-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  padding: 10px;
+}
+
+.clear-filter {
+  border: none;
+  background: none;
+}

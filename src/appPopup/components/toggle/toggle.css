@@ -1,0 +1,25 @@
+.toggle_container {
+  width: 26px;
+  background: #5d5e62;
+  border-radius: 50px;
+  padding: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease-out;
+  margin: 0 8px 0 2px;
+  height: 14px;
+
+  &.checked {
+    background: #008fd0;
+
+    .toggle_item {
+      margin-left: auto;
+    }
+  }
+
+  .toggle_item {
+    width: 12px;
+    height: 12px;
+    background: #ffff;
+    border-radius: 50px;
+  }
+}

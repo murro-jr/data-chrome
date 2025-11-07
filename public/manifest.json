@@ -1,0 +1,46 @@
+{
+  "short_name": "TheGrid",
+  "name": "TheGrid",
+  "version": "1.0.11",
+  "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAo360rfMWhuLNUUIZoZ9/4MwNuH10s3wmRLzEzOLUCniSKL8Cv1IF9UTeoubqU4JD7fkco20mrI0dXuoJ931+f7FbzpnOsWrNe8lFDgSCBa61d36irpZGaZKWvUn33koHz8ABoAuDFSDqhWcTHqqEQvUjIE8JTmtixVupeFALZcTFkl3AXRbVkwPYkyXQJ6DT55Gxu+/YNKJGBqI47ekQegyR4HIga8fGARoSKccco8EAAne+f02tT98CiHDmRpwB4v2HXwPdfj0bOmFO2qRERkGjE+Ep2MAA3mmrq38re91KOiOek5pk+aMABK92MdaJf6SnfU56mJmKx/X3KtS3SQIDAQAB",
+  "homepage_url": "https://sgpgrid.com",
+  "host_permissions": ["<all_urls>"],
+  "permissions": ["cookies", "tabs", "activeTab", "scripting", "storage", "sidePanel"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TheGrid",
+    "default_icon": {
+      "16": "images/favicon.png",
+      "48": "images/favicon.png",
+      "128": "images/favicon.png"
+    }
+  },
+  "icons": {
+    "16": "images/favicon.png",
+    "48": "images/favicon.png",
+    "128": "images/favicon.png"
+  },
+  "side_panel": {
+    "default_path": "profile.html"
+  },
+  "background": {
+    "service_worker": "static/js/backgroundWorker.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["images/logo-grid-128.png", "images/drag-handle.svg"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["static/js/renderBtn.js", "static/js/removeBtn.js"],
+      "css": ["static/css/styles.css"]
+    }
+  ],
+  "externally_connectable": {
+    "matches": ["http://localhost:3000/*", "https://stage.gridapp.io/*", "https://app.sgpgrid.com/*"]
+  }
+}

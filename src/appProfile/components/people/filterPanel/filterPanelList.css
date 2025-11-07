@@ -1,0 +1,32 @@
+.filter-panel-list-wrapper {
+  max-height: 250px;
+  overflow-y: scroll;
+  font-family: 'Inter', sans-serif;
+
+  .filter-panel-list-item {
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fafafa;
+    color: black;
+    padding: 10px;
+    margin: 5px auto;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    width: 80%;
+    height: 30px;
+
+    &:hover {
+      background-color: #f5fdff;
+      color: #008fd0;
+    }
+  }
+
+  .filter-panel-list-item-selected {
+    background: #f5fdff;
+    color: #008fd0;
+  }
+}

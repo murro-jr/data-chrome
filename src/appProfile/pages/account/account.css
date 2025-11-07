@@ -1,0 +1,127 @@
+.account-container {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+
+  .account-header {
+    box-shadow:
+      0 4px 6px -1px rgba(0, 0, 0, 0.1),
+      0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    /* Bottom shadow */
+    position: relative;
+    padding: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    .account-primary {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+
+      .account-name {
+        font-size: 14px;
+        font-weight: 700;
+        color: #202628;
+      }
+
+      .account-type {
+        font-size: 11.02px;
+        font-weight: 700;
+        color: #979797;
+      }
+    }
+
+    .account-overview {
+      cursor: pointer;
+    }
+  }
+
+  .account-block-list {
+    padding: 20px 0;
+
+    .account-get-help-btn {
+      display: block;
+      margin: 10px auto;
+    }
+
+    .account-block {
+      background-color: white;
+      border: 1px solid #e7e7e7;
+      border-radius: 10px;
+      width: 80%;
+      margin: 10px auto;
+      padding: 20px;
+
+      .account-block-title {
+        text-align: left;
+        margin-bottom: 10px;
+        font-size: 14.66px;
+        font-weight: 600;
+        color: #5d5e62;
+      }
+
+      .account-block-row {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px;
+
+        .account-block-row-cell,
+        .account-block-row-value {
+          width: 150px;
+          text-align: left;
+          font-weight: 700;
+        }
+
+        .account-block-row-cell {
+          font-size: 11px;
+          color: #979797;
+          margin-left: 15px;
+          display: flex;
+          flex-direction: row;
+          justify-content: left;
+          align-items: center;
+
+          .row-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: black;
+            margin-left: 5px;
+          }
+        }
+
+        .account-block-row-value {
+          color: #404f5e;
+          margin-left: 40px;
+        }
+
+        .account-block-link {
+          cursor: pointer;
+        }
+      }
+    }
+
+    .account-get-help-btn {
+      border: none;
+      background: #26345e;
+      color: white;
+      padding: 10px 30px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: 30px;
+      max-width: 30%;
+      margin: 0 auto;
+
+      .account-open-external {
+        margin-left: 10px;
+      }
+    }
+  }
+}

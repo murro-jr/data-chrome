@@ -1,0 +1,42 @@
+.onboarding-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: left;
+  padding: 20px;
+  gap: 10px;
+
+  .onboarding-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    color: #26345e;
+    text-align: left;
+
+    span {
+      color: #d42d60;
+    }
+  }
+
+  .onboarding-step {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: flex-start;
+    justify-content: left;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 18px;
+  }
+
+  .onboarding-confirm {
+    width: 90%;
+    border-radius: 100px;
+    padding: 10px 12px;
+    background-color: #26345e;
+    color: white;
+    border: none;
+  }
+}

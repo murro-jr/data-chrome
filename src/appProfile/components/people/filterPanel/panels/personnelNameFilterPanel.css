@@ -1,0 +1,48 @@
+.personnel-header-title,
+.personnel-header-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  text-align: left;
+  color: #5d5e62;
+}
+
+.personnel-header-title {
+  padding: 10px;
+}
+
+.personnel-header-subtitle,
+.personnel-tags-list {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.personnel-tags-list {
+  max-width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.personnel-input {
+  margin: 10px auto;
+  border: 1px solid #808083;
+  width: 70%;
+  border-radius: 10px;
+  color: #808083;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: left;
+}
+
+.clear-filter {
+  border: none;
+  background: none;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: left;
+  color: #808083;
+  margin-left: 10px;
+}

@@ -1,0 +1,48 @@
+.tags-wrapper {
+  padding: 5px 0;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+
+  .tag-item {
+    font-size: 12px;
+    background: #f5fdff;
+    color: #008fd0;
+    border: 0.52px solid #008fd0;
+    border-radius: 10px;
+    padding: 5px 15px;
+    margin: 0 5px 5px 0;
+    border-radius: 17.1px;
+    max-width: 25%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+    .tag-text {
+      max-width: 100%;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .tag-item-clickable {
+    cursor: pointer;
+  }
+
+  .popup-active {
+    background: rgba(0, 0, 0, 0.01) !important;
+    z-index: 1 !important;
+  }
+}
+
+.tag-tooltip {
+  max-width: 95px !important;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px !important;
+}

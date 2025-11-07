@@ -1,0 +1,35 @@
+.the-grid-extension-btn {
+  position: fixed;
+  top: 100px;
+  right: 0;
+  background-color: #fff;
+  color: black;
+  text-align: center;
+  min-width: 43px;
+  max-width: 43px;
+  min-height: 43px;
+  max-height: 43px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 100000 !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.25);
+  border-radius: 5px;
+
+  .the-grid-draggable {
+    width: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  img {
+    width: 30px;
+    pointer-events: none;
+  }
+}

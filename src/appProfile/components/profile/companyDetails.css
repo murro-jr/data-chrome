@@ -1,0 +1,30 @@
+.popup-active {
+  background: rgba(0, 0, 0, 0.01) !important;
+  z-index: 1 !important;
+}
+
+.company-details-container {
+  border-radius: 10px;
+  border: 1px solid #e7e7e7;
+  padding: 5px;
+  margin: 20px auto;
+  width: 90%;
+  background: #fefefe;
+  font-family: 'Inter', sans-serif;
+  padding-bottom: 20px;
+
+  .company-details-title {
+    padding-left: 20px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+    color: #5d5e62;
+  }
+
+  .company-details-list {
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+  }
+}

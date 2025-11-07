@@ -1,0 +1,55 @@
+.people-location-header-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  padding: 10px;
+}
+
+.people-location-input-block {
+  display: flex;
+  align-items: center;
+
+  img {
+    position: absolute;
+    left: 55px;
+  }
+
+  .people-location-input {
+    width: 80%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding-left: 30px;
+    border: 1px solid #808083;
+    border-radius: 50px;
+    font-family: 'Inter', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #808083;
+  }
+}
+
+.people-location-second-list-btn {
+  border: 0.91px solid #808083;
+  border-radius: 45px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  padding: 10px 20px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #808083;
+
+  &:hover {
+    background-color: #e9efff;
+    color: #808083;
+  }
+}
+
+.clear-filter {
+  border: none;
+  background: none;
+}

@@ -1,0 +1,37 @@
+.filter-panel-btn {
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  padding: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  border: 1px solid #808083;
+  color: #26345e;
+  align-items: center;
+  height: 24px;
+  &:hover {
+    background-color: #e9efff;
+    color: #26345e;
+    border: 1px solid #808083;
+  }
+
+  .filter-panel-btn-count {
+    color: white;
+    border-radius: 2px;
+    background: #26345e;
+    font-size: 12px;
+    font-weight: 700;
+    width: 24px;
+    height: 19px;
+    text-align: center;
+    padding-top: 5px;
+  }
+}
+
+.filter-panel-btn-active {
+  background: #e9efff;
+  max-height: 25px;
+}

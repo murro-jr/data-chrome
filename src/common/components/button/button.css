@@ -1,0 +1,24 @@
+.button-wrapper {
+  border: 1px solid black;
+  color: black;
+  min-width: 60px;
+  padding: 5px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.button-disabled {
+  margin-left: 5px;
+  color: lightgrey !important;
+  background-color: darkgrey !important;
+  border: 1px solid lightgrey !important;
+  cursor: default !important;
+
+  &:hover {
+    background-color: transparent;
+    color: inherit;
+    cursor: not-allowed;
+  }
+}

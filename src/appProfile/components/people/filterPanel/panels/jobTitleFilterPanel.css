@@ -1,0 +1,48 @@
+.job-title-header-title,
+.job-title-header-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  text-align: left;
+  color: #5d5e62;
+}
+
+.job-title-header-title {
+  padding: 10px;
+}
+
+.job-title-header-subtitle,
+.job-title-tags-list {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.job-title-tags-list {
+  max-width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.job-title-input {
+  margin: 10px auto;
+  border: 1px solid #808083;
+  width: 70%;
+  border-radius: 10px;
+  color: #808083;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: left;
+}
+
+.clear-filter {
+  border: none;
+  background: none;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: left;
+  color: #808083;
+  margin-left: 10px;
+}

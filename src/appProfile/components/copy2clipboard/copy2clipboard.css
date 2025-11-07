@@ -1,0 +1,28 @@
+.copy-2-clipboard-wrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.copied-text {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #0b4865;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  opacity: 1;
+  transition: opacity 0.3s ease-in-out;
+  z-index: 10;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+img {
+  cursor: pointer;
+}

@@ -1,0 +1,64 @@
+.profile-header-btn-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  width: 100%;
+  margin: 0 auto;
+  padding: 5px 0;
+
+  .profile-header-btn-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin: 0 auto;
+
+    .profile-header-saved {
+      color: green;
+      border-radius: 10px;
+      padding: 5px;
+      margin: 5px;
+    }
+
+    .profile-header-exported {
+      color: black;
+      border-radius: 10px;
+      padding: 5px;
+      margin: 5px;
+    }
+
+    .profile-header-exported,
+    .profile-header-saved {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+
+      .profile-header-label {
+        margin-left: 2px;
+      }
+    }
+
+    .profile-btn {
+      border: none;
+      color: #26345e;
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+
+      .profile-btn-label {
+        margin-left: 5px;
+      }
+    }
+
+    .profile-btn-disabled {
+      color: #9ba2b5;
+      img {
+        filter: sepia(100%) saturate(100%) hue-rotate(190deg) brightness(200%);
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.shortlist-cancel {
+  border: none;
+  color: rgba(128, 128, 131, 1);
+  font-family: 'Inter', sans-serif;
+  font-size: 12.62px;
+  font-weight: 700;
+  text-align: center;
+
+  &:hover {
+    background-color: white;
+    color: rgba(128, 128, 131, 1);
+  }
+}

@@ -1,0 +1,65 @@
+.email-info-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  gap: 7px;
+
+  .email-info-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 28px;
+    text-align: center;
+    color: #26345e;
+  }
+
+  .email-info-subtitle {
+    font-family: 'Roboto';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+    text-align: center;
+    color: #808083;
+  }
+
+  .email-info-balance {
+    border: 1px solid #e9ebef;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 90%;
+    padding: 10px;
+    gap: 8px;
+
+    .email-balance-header {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 16px;
+    }
+
+    .email-balance-item {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+
+      .email-balance-label {
+        font-family: 'Roboto';
+        font-weight: 400;
+        font-size: 12px;
+      }
+
+      .email-balance-value {
+        font-family: 'Roboto';
+        font-weight: 400;
+        font-size: 16px;
+      }
+    }
+  }
+}

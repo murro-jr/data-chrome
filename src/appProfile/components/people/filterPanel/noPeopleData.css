@@ -1,0 +1,9 @@
+.no-people-data-wrapper {
+  border-radius: 10px;
+  border: 1px dashed black;
+  width: 80%;
+  margin: 5px auto;
+  padding: 10px;
+  font-size: 12px;
+  color: midnightblue;
+}

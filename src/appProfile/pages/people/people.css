@@ -1,0 +1,121 @@
+.people-container {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 20px;
+
+  .people-count {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 30px auto 0 30px;
+    color: #26345e;
+    padding-bottom: 5px;
+  }
+
+  .people-btn-block {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    width: 80%;
+
+    .people-btn {
+      display: flex;
+      flex-direction: row;
+      max-width: 120px;
+      background: #ffffff;
+      cursor: pointer;
+
+      .people-icon {
+        width: 15px;
+        height: 15px;
+        padding: 0 5px;
+      }
+    }
+
+    .popup-active {
+      background-color: darkgray !important;
+    }
+  }
+
+  .people-view-charts {
+    border: none;
+    background: #26345e;
+    color: white;
+    padding: 10px 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 30px;
+
+    .people-view-icon {
+      margin-left: 10px;
+    }
+  }
+}
+
+.people-actions-popup {
+  width: 91%;
+  height: 120px;
+  background-color: #eeeeee;
+  padding: 15px;
+  font-family: 'Inter', sans-serif;
+  position: fixed;
+  bottom: 80px;
+  display: flex;
+  flex-direction: column;
+
+  .people-actions-container {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+    .people-export-options {
+      position: absolute !important;
+      bottom: 100px !important;
+    }
+
+    .people-selected-records {
+      font-size: 12px;
+      font-weight: 500;
+      text-align: left;
+      margin-left: 10px;
+    }
+
+    .people-export-records,
+    .people-shortlist-records {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #26345e;
+      border-radius: 6px;
+      width: 90%;
+      margin: 0 auto;
+      margin-top: 15px;
+
+      .action-label {
+        padding: 5px 20px;
+      }
+    }
+
+    .people-export-records {
+      color: #26345e;
+      background-color: white;
+    }
+
+    .people-shortlist-records {
+      color: white;
+      background-color: #26345e;
+      margin-top: 5px;
+    }
+  }
+}

@@ -1,0 +1,33 @@
+.insights-block {
+  margin: 5px auto;
+  width: 80%;
+  border-radius: 10px;
+  text-align: left;
+  border: 1px solid #e7e7e7;
+  padding: 20px;
+  font-family: 'Inter', sans-serif;
+
+  .insights-block-title {
+    color: #5d5e62;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .insights-block-subtitle {
+    color: #606e74;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .insights-block-point-list {
+    margin-left: -20px;
+
+    .insights-block-point {
+      color: #202628;
+      font-size: 12px;
+      font-weight: 700;
+    }
+  }
+}

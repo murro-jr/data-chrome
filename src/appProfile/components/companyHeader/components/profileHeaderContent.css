@@ -1,0 +1,116 @@
+.profile-header-content {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e7e7e7;
+  width: 100%;
+  margin: 0 auto;
+  min-height: 200px;
+  position: relative;
+
+  .profile-header-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    width: 90%;
+    margin: 0 auto;
+    position: relative;
+
+    .profile-header-contact-block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      height: 22px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 10px 0;
+      position: relative;
+
+      .profile-header-blur {
+        filter: blur(5px);
+        user-select: none;
+        pointer-events: none;
+      }
+
+      .profile-header-contact {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 14px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        padding: 4px;
+        cursor: pointer;
+        margin-right: 8px;
+        gap: 10px;
+
+        .profile-header-icon {
+          width: 12px;
+          height: 12px;
+          margin-right: 5px;
+        }
+
+        .profile-header-label {
+          max-width: 100%;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+          color: #26345e;
+        }
+      }
+
+      .profile-linkedin {
+        height: 30px;
+
+        span {
+          margin-left: 5px;
+        }
+      }
+    }
+
+    .profile-header-description {
+      position: relative;
+      font-size: 12px;
+      font-weight: 500;
+      width: 100%;
+      margin-top: 80px;
+      text-align: left;
+
+      .description-content {
+        height: 30px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        /* Number of lines before ellipsis */
+        -webkit-box-orient: vertical;
+      }
+
+      #read-more {
+        display: inline;
+      }
+
+      #read-less {
+        display: none;
+      }
+
+      a {
+        text-decoration: none;
+        color: #26345e;
+      }
+    }
+  }
+}
+
+.contact-tooltip {
+  max-height: 25px !important;
+  max-width: 95px !important;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}

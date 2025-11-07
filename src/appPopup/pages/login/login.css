@@ -1,0 +1,71 @@
+.login-container {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+  padding-bottom: 40px;
+}
+
+.login-welcome {
+  font-weight: 600;
+  font-size: 24px;
+  color: #26345e;
+  text-align: left;
+  margin: 30px 0 0 20px;
+}
+
+.login-no-account {
+  font-weight: 700;
+  font-size: 14px;
+  text-align: left;
+  margin: 20px 0 0 20px;
+  color: #18191f;
+}
+
+.login-signup {
+  color: #008fd0;
+}
+
+.login-email,
+.login-google,
+.login-office {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  border: 1px solid var(--button-outline-outline, #e7e7e7);
+  border-radius: 20px;
+  color: #18191f;
+  font-weight: 600;
+  font-size: 14px;
+  margin: 40px auto 0 auto;
+  width: 276px;
+}
+
+.login-office {
+  margin-top: 10px !important;
+}
+
+.login-icon {
+  margin-right: 10px;
+}
+
+.login-open-external {
+  margin-left: 10px;
+}
+
+.login-continue {
+  color: #808083;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.login-continue::before,
+.login-continue::after {
+  display: inline-block;
+  content: '';
+  border-top: 1px solid #e7e7e7;
+  width: 50px;
+  margin: 0 5px 5px 2px;
+}
